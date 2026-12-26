@@ -1,0 +1,137 @@
+/* =========================================================
+   Bookings.css — Bookings page specific styles
+   ========================================================= */
+
+.page-title-box-booking {
+  background: linear-gradient(15deg, #0b5d5d, #83e1ef);
+  padding: 18px 24px;
+  border-radius: 18px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 8px 20px rgba(11, 93, 93, 0.2);
+}
+
+.page-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Toolbar row: filters left, summary right */
+.bookings-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.bookings-filters {
+  display: flex;
+  gap: 8px;
+}
+
+.bookings-filter-btn {
+  font-size: 12px;
+}
+
+/* Summary pills on the right */
+.bookings-summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sum-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.sum-label {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.sum-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.sum-confirmed { color: #0f6e56; }
+.sum-pending   { color: #854f0b; }
+.sum-cancelled { color: #a32d2d; }
+
+.sum-divider {
+  width: 1px;
+  height: 28px;
+  background: #e5e7eb;
+}
+
+/* Table */
+.bookings-id {
+  font-family: monospace;
+  color: #6b7280;
+}
+
+.bookings-amount {
+  font-weight: 600;
+}
+
+.tables {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tables th {
+  text-align: left;
+  padding: 14px 16px;
+  font-weight: 700;
+}
+
+.tables td {
+  padding: 18px 16px;
+  vertical-align: middle;
+}
+
+.tables tr:not(:last-child) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.tables th:last-child,
+.tables td:last-child {
+  text-align: center;
+}
+
+/* Status badges */
+.badge--confirmed {
+  background: #dcfce7;
+  color: #166534;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge--pending {
+  background: #fef3c7;
+  color: #92400e;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge--cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}

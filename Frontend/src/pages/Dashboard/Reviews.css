@@ -1,0 +1,16 @@
+/* =========================================================
+   Reviews.css — Reviews page specific styles
+   ========================================================= */
+
+.review-stars {
+  color: #f59e0b;
+  letter-spacing: 1px;
+}
+
+.review-comment {
+  max-width: 260px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+

@@ -1,0 +1,156 @@
+/* =========================================================
+   Users.css — Users page specific styles
+   ========================================================= */
+.users-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.users-search {
+  width: 320px;
+  max-width: 100%;
+}
+
+.users-index {
+  color: #9ca3af;
+}
+.users-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.users-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e0f2fe;
+  color: #075985;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.users-name {
+  font-weight: 600;
+}
+
+.users-email {
+  color: #4b5563;
+}
+
+.users-date {
+  color: #6b7280;
+}
+
+.users-status {
+  text-align: center;
+}
+
+.page-title-box-user {
+  background: linear-gradient(15deg, #0b5d5d, #83e1ef);
+  padding: 18px 24px;
+  border-radius: 18px;
+  margin-bottom: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-shadow: 0 8px 20px rgba(11, 93, 93, 0.2);
+}
+
+.page-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+
+.users-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    /* Hide scrollbar */
+    scrollbar-width: none;      /* Firefox */
+    -ms-overflow-style: none;   /* Internet Explorer/Edge */
+}
+
+.users-table-wrapper::-webkit-scrollbar {
+    display: none;              /* Chrome, Edge, Safari */
+}
+
+
+.table {
+  width: 100%;
+  table-layout: collapse;
+}
+
+
+.table th,
+.table td {
+  padding: 16px 12px;
+  vertical-align: middle;
+}
+.users-status,
+.users-status-col {
+  text-align: center;
+}
+
+.table th {
+  text-align: left;
+  padding: 14px 16px;
+  font-weight: 700;
+}
+
+.table td {
+  padding: 18px 16px;
+  vertical-align: middle;
+}
+
+.table tr:not(:last-child) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+.table th:last-child,
+.table td:last-child {
+  text-align: center;
+}
+
+
+.users-actions{
+  display:flex;
+  justify-content:center;
+  gap:8px;
+}
+
+.btn--warning{
+  background:#fef3c7;
+  color:#92400e;
+  border:none;
+}
+
+.btn--success{
+  background:#dcfce7;
+  color:#166534;
+  border:none;
+}
+
+.btn--danger{
+  background:#fee2e2;
+  color:#b91c1c;
+  border:none;
+}
+
+.users-actions button{
+  padding:6px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:13px;
+}
